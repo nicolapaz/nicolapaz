@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hola, soy Nicolás Lapaz
 
-<!--
-**nicolapaz/nicolapaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desarrollador de software junior  
+🎓 Estudiante de Análisis de Sistemas (BIOS)  
+📍 Montevideo, Uruguay  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologías principales
+
+- C# | ASP.NET MVC  
+- SQL (SQL Server, SQLite)
+
+---
+
+## 🧩 Tecnologías complementarias
+
+- Java | Spring Boot  
+- Flutter | Dart  
+- PHP | Laravel  
+
+---
+
+## 📂 Proyectos destacados
+
+- 🧾 Sistema de Ventas (MVC)  
+- 📱 App Mobile en Flutter  
+
+---
+
+## 💼 Experiencia
+
+Experiencia de más de 8 años en entorno corporativo en Mercado Libre, trabajando con métricas, reportes y resolución de problemas.
+
+---
+
+## 📫 Contacto
+
+📧 nicolapaz96@gmail.com
