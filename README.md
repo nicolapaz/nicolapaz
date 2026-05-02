@@ -1,7 +1,8 @@
 # 👋 Hola, soy Nicolás Lapaz
 
 💻 Desarrollador de software junior  
-🎓 Estudiante de Análisis de Sistemas (BIOS)  
+🎓 Estudiante de Análisis de Sistemas (BIOS)
+🎓 Estudiante de Ingeniería en Sistemas – UDELAR
 📍 Montevideo, Uruguay  
 
 ---
@@ -20,6 +21,7 @@
 - PHP | Laravel  
 - PostgreSQL | MySQL  
 - C++
+- GeneXus
 
 ---
 
