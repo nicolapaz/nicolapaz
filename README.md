@@ -10,21 +10,32 @@
 
 - C# | ASP.NET MVC  
 - SQL (SQL Server, SQLite)
+- Java | Spring Boot
+- Flutter | Dart
 
 ---
 
 ## 🧩 Tecnologías complementarias
 
-- Java | Spring Boot  
-- Flutter | Dart  
 - PHP | Laravel  
+- PostgreSQL | MySQL  
+- C++
 
 ---
 
 ## 📂 Proyectos destacados
 
-- 🧾 Sistema de Ventas (MVC)  
-- 📱 App Mobile en Flutter  
+### 🧾 Sistema de Ventas (C# - MVC)
+Aplicación web con gestión de ventas, artículos y estados.  
+→ Arquitectura MVC, lógica de negocio y manejo de base de datos  
+
+### 💼 Portal de Empleos (Java - Spring Boot)
+Plataforma para gestión de ofertas laborales y postulaciones.  
+→ Manejo de usuarios, reclutadores y relaciones entre entidades  
+
+### 📱 App Mobile (Flutter)
+Aplicación mobile con navegación e interfaz de usuario.  
+→ Desarrollo mobile con Flutter y Dart 
 
 ---
 
